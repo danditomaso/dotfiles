@@ -65,3 +65,6 @@ home/.config/herdr/herdr-client.log
 home/.config/herdr/session.json
 home/.config/herdr/*.bak
 home/.config/herdr/*.bak.*
+
+# Skill configs hold work org and email; copy config.example.json to config.json locally
+skills/*/config.json

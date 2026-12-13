@@ -1,0 +1,6 @@
+{
+  "org": "https://dev.azure.com/<your-org>",
+  "project": "<Project name>",
+  "user": "you@example.com",
+  "displayName": "<Your name>"
+}
