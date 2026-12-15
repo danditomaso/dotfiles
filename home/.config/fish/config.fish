@@ -20,8 +20,6 @@ fish_add_path ~/.dotfiles
 source ~/.orbstack/shell/init2.fish 2>/dev/null || :
 
 
-# fnm (Node version manager) — evaluates PATH + enables auto-switch on cd via .nvmrc
-fnm env --use-on-cd | source
 
 # pnpm
 set -gx PNPM_HOME "/Users/dand/Library/pnpm"
