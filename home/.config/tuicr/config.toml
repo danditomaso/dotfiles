@@ -1,0 +1,4 @@
+wrap = true
+appearance = "system"
+theme_dark = "github-dark"
+theme_light = "github-light"

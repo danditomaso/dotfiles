@@ -11,3 +11,8 @@ agent_notes = false
 copy_decorations = false
 transparent_background = false
 cursor_line = "row"
+theme = "terminal"
+
+[keybindings]
+"hunk.view.toggleFilesPane" = "F"
+"hunk.review.saveNote" = ["ctrl+l", "ctrl+s"]
