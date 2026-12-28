@@ -1,11 +1,9 @@
--- Keybinds ported from ghostty (home/.config/ghostty/config), which were
--- ported from tmux. Rex's own defaults stay active alongside these.
+-- Keybinds ported from tmux. Rex's own defaults stay active alongside these.
 -- ctrl+shift is taken by Tinycast window management, so those binds use cmd+shift.
 
 -- Splits
 rex.bind("cmd+shift+\\", "pane.split.right")
 rex.bind("ctrl+-", "pane.split.down")
-rex.bind("cmd+shift+s", "pane.split.auto")
 rex.bind("ctrl+alt+h", "pane.split.left")
 rex.bind("ctrl+alt+j", "pane.split.down")
 rex.bind("ctrl+alt+k", "pane.split.up")
@@ -29,3 +27,7 @@ rex.bind("cmd+shift+k", "pane.focus.up")
 rex.bind("cmd+shift+l", "pane.focus.right")
 rex.bind("cmd+shift+p", "pane.focus_previous")
 rex.bind("cmd+shift+space", "pane.focus_next")
+
+-- Tabs
+rex.bind("cmd+shift+n", "client.tab.next")
+rex.bind("cmd+shift+b", "client.tab.previous")

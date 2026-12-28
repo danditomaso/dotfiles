@@ -16,8 +16,7 @@ macOS dev env via GNU Stow. Fish + Neovim + Tmux + Git + jj.
 │   ├── tmux/           # Multiplexer + TPM plugins
 │   ├── git/            # Conditional work config
 │   ├── jj/             # Jujutsu VCS + intent-check hook
-│   ├── opencode/       # AI agent config (AGENTS.md)
-│   └── ghostty/        # Terminal
+│   └── opencode/       # AI agent config (AGENTS.md)
 ├── packages/
 │   ├── bundle          # Base Brewfile (29 formulas, 12 casks)
 │   └── bundle.work     # Work additions (formulas only)

@@ -24,6 +24,7 @@ __pycache__/
 home/.local/share/
 home/.local/state/
 home/.local/pipx/
+home/.local/.IdentityService/
 home/.config/raycast/
 home/.config/sanity/
 home/.config/vercel-plugin/
