@@ -10,38 +10,10 @@ vim.keymap.set("n", "<space>", "<nop>", { desc = "Disable space (leader) in norm
 
 vim.keymap.set("n", "<C-/>", "<nop>")
 
--- Window and tmux navigation (christoomey/vim-tmux-navigator)
-vim.keymap.set("n", "<C-j>", function()
-	if vim.fn.exists(":TmuxNavigateDown") ~= 0 then
-		vim.cmd.TmuxNavigateDown()
-	else
-		vim.cmd.wincmd("j")
-	end
-end, { desc = "Navigate down" })
-
-vim.keymap.set("n", "<C-k>", function()
-	if vim.fn.exists(":TmuxNavigateUp") ~= 0 then
-		vim.cmd.TmuxNavigateUp()
-	else
-		vim.cmd.wincmd("k")
-	end
-end, { desc = "Navigate up" })
-
-vim.keymap.set("n", "<C-l>", function()
-	if vim.fn.exists(":TmuxNavigateRight") ~= 0 then
-		vim.cmd.TmuxNavigateRight()
-	else
-		vim.cmd.wincmd("l")
-	end
-end, { desc = "Navigate right" })
-
-vim.keymap.set("n", "<C-h>", function()
-	if vim.fn.exists(":TmuxNavigateLeft") ~= 0 then
-		vim.cmd.TmuxNavigateLeft()
-	else
-		vim.cmd.wincmd("h")
-	end
-end, { desc = "Navigate left" })
+vim.keymap.set("n", "<C-h>", "<C-w>h", { desc = "Navigate left" })
+vim.keymap.set("n", "<C-j>", "<C-w>j", { desc = "Navigate down" })
+vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Navigate up" })
+vim.keymap.set("n", "<C-l>", "<C-w>l", { desc = "Navigate right" })
 
 -- Swap between last two buffers
 vim.keymap.set("n", "<leader>'", "<C-^>", { desc = "Switch to last buffer" })

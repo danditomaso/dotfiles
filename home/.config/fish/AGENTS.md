@@ -62,7 +62,6 @@ fish/
 | `oc` | opencode |
 | `wr` | wrangler |
 | `lc` | localcode (dev opencode) |
-| `ks` | tmux kill-server |
 | `pbc`/`pbp` | pbcopy/pbpaste |
 
 ## GIT ABBREVIATIONS

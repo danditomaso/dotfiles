@@ -3,7 +3,7 @@
 **Generated:** 2026-01-29T00:00:00Z
 **Commit:** f2997bb
 
-macOS dev env via GNU Stow. Fish + Neovim + Tmux + Git + jj.
+macOS dev env via GNU Stow. Fish + Neovim + Git + jj.
 
 ## STRUCTURE
 
@@ -13,7 +13,6 @@ macOS dev env via GNU Stow. Fish + Neovim + Tmux + Git + jj.
 ├── home/.config/       # Stowed to ~/.config/
 │   ├── fish/           # Shell (AGENTS.md)
 │   ├── nvim/           # Editor (AGENTS.md)
-│   ├── tmux/           # Multiplexer + TPM plugins
 │   ├── git/            # Conditional work config
 │   ├── jj/             # Jujutsu VCS + intent-check hook
 │   └── opencode/       # AI agent config (AGENTS.md)
@@ -33,7 +32,6 @@ macOS dev env via GNU Stow. Fish + Neovim + Tmux + Git + jj.
 | Git alias | `home/.config/git/config` [alias] section |
 | Neovim plugin | `home/.config/nvim/lua/plugins/<name>.lua` |
 | Neovim keymap | `home/.config/nvim/lua/dmmulroy/keymaps.lua` |
-| Tmux binding | `home/.config/tmux/tmux.conf` |
 | jj alias | `home/.config/jj/config.toml` [aliases] |
 | Work git identity | Auto via `home/.config/git/work_config` for `~/Code/work/` |
 
@@ -73,14 +71,11 @@ dot gen-ssh-key       # Generate ed25519 key by email domain
 |------|-------|-------|
 | Fish | `config.fish` | Sources `conf.d/`, sets EDITOR/MANPAGER |
 | Neovim | `init.lua` | 1 line: `require("dmmulroy")` |
-| Tmux | `tmux.conf` | Prefix `C-;`, auto-installs TPM |
 | Git | `config` | SSH signing, `pull.rebase`, conditional include |
 | jj | `config.toml` | SSH signing, private commits blocked, intent-check hook |
 
 ## UNIQUE STYLES
 
-- tmux prefix: `C-;` (not `C-b`)
-- tmux splits: `\` horizontal, `Enter` vertical
 - nvim: `jj`/`JJ` exit insert, `H`/`L` line start/end
 - git: `fomo` = fetch origin main + rebase
 - Theme: Catppuccin Macchiato across tools
@@ -89,5 +84,4 @@ dot gen-ssh-key       # Generate ed25519 key by email domain
 
 - jj hook warns on push if AGENTS.md stale
 - `dot update` handles WARP VPN brew API issues automatically
-- Tmux theme must load BEFORE continuum (status-right conflict)
 - opencode/ has node_modules (exception to stow anti-pattern)
